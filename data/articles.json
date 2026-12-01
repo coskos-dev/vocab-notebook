@@ -1,5 +1,95 @@
 [
   {
+    "id": "https://www.npr.org/2026/11/30/nx-s1-6055662/what-black-friday-spending-surge-says-about-the-state-of-the-u-s-economy",
+    "source": "NPR Economy",
+    "title": "What Black Friday spending surge says about the state of the U.S. economy",
+    "summary": "NPR's Steve Inskeep speaks with David Wessel of the Brookings Institution about what early holiday shopping data say about consumer sentiment and the health of the economy.",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6055662/what-black-friday-spending-surge-says-about-the-state-of-the-u-s-economy",
+    "published": "Mon, 30 Nov 2026 04:37:58 -0500",
+    "collected_at": "2026-12-01T09:38:04.505693+00:00"
+  },
+  {
+    "id": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records",
+    "source": "NPR Economy",
+    "title": "Holiday season spending expected to break records",
+    "summary": "Thanksgiving weekend shopping data shows that the holiday season is on track to break spending records.",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records",
+    "published": "Mon, 30 Nov 2026 04:38:09 -0500",
+    "collected_at": "2026-12-01T09:38:04.505679+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+    "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+    "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 30 Nov 2026 10:17:10 GMT",
+    "collected_at": "2026-12-01T09:38:04.451121+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+    "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
+    "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 01 Dec 2026 09:17:47 GMT",
+    "collected_at": "2026-12-01T09:38:04.451114+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "US issues rare warning over risks of doing business in China",
+    "summary": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+    "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 01 Dec 2026 01:55:03 GMT",
+    "collected_at": "2026-12-01T09:38:04.451111+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
+    "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
+    "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 01 Dec 2026 07:19:57 GMT",
+    "collected_at": "2026-12-01T09:38:04.451107+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+    "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 01 Dec 2026 08:40:34 GMT",
+    "collected_at": "2026-12-01T09:38:04.451104+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Thames Water's lenders submit last ditch rescue plan",
+    "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+    "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 01 Dec 2026 09:37:26 GMT",
+    "collected_at": "2026-12-01T09:38:04.451100+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
+    "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+    "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 01 Dec 2026 09:19:50 GMT",
+    "collected_at": "2026-12-01T09:38:04.451096+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+    "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+    "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 01 Dec 2026 07:59:30 GMT",
+    "collected_at": "2026-12-01T09:38:04.451077+00:00"
+  },
+  {
     "id": "https://www.npr.org/2026/11/29/nx-s1-6054064/why-the-us-government-is-increasingly-acquiring-stakes-in-private-companies",
     "source": "NPR Economy",
     "title": "Why the US government is increasingly acquiring stakes in private companies",
@@ -2608,95 +2698,5 @@
     "link": "https://www.npr.org/2026/10/15/nx-s1-6001707/despite-bad-inflation-report-trump-says-economy-is-doing-fine",
     "published": "Thu, 15 Oct 2026 04:46:33 -0400",
     "collected_at": "2026-10-15T23:22:27.781909+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/ck8dz1me439no?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Healey says surprise UK growth is 'sign of resilience' ahead of Budget",
-    "summary": "The economy grew by 0.1% in August, defying analysts' expectations of a slight contraction.",
-    "link": "https://www.bbc.co.uk/news/articles/ck8dz1me439no?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 15 Oct 2026 13:25:17 GMT",
-    "collected_at": "2026-10-15T23:22:27.718125+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cr6240q1w136o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Living with a stink? Technology might help",
-    "summary": "Smells from rubbish dumps and industrial facilities are being more carefully monitored.",
-    "link": "https://www.bbc.co.uk/news/articles/cr6240q1w136o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 15 Oct 2026 23:18:21 GMT",
-    "collected_at": "2026-10-15T23:22:27.718112+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c9j3dvezpdz0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "'I paid thousands to a company for jobs that never came'",
-    "summary": "Apurv Patel is one of several people who say they were promised job opportunities that did not appear.",
-    "link": "https://www.bbc.co.uk/news/articles/c9j3dvezpdz0o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 15 Oct 2026 17:19:49 GMT",
-    "collected_at": "2026-10-15T23:22:27.718107+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqzjx448vxkgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "AI giant Anthropic woos potential investors ahead of stock market debut",
-    "summary": "It comes as some investors have become concerned about the amount of money being spent on AI infrastructure.",
-    "link": "https://www.bbc.co.uk/news/articles/cqzjx448vxkgo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 15 Oct 2026 11:34:55 GMT",
-    "collected_at": "2026-10-15T23:22:27.718102+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cm79pe5yej7no?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Nandy 'minded to intervene' in Sky's £1.6bn takeover of ITV entertainment arm",
-    "summary": "The culture secretary says the deal could affect free expression in the media and the variety of Britain's news landscape.",
-    "link": "https://www.bbc.co.uk/news/articles/cm79pe5yej7no?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 15 Oct 2026 14:55:21 GMT",
-    "collected_at": "2026-10-15T23:22:27.718096+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c36lk280kd1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "I find it quite demoralising in store - why I do all my shopping online",
-    "summary": "After Primark announced plans for home delivery, we hear from women who never go into clothes stores.",
-    "link": "https://www.bbc.co.uk/news/articles/c36lk280kd1o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 15 Oct 2026 23:16:12 GMT",
-    "collected_at": "2026-10-15T23:22:27.718089+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c32l4k2xdvrzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Banks say Healey is planning Budget tax raid on their profits",
-    "summary": "Senior banking executives have told the BBC they expect to be \"on the menu\" in the chancellor's Budget tax later this month.",
-    "link": "https://www.bbc.co.uk/news/articles/c32l4k2xdvrzo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 15 Oct 2026 17:14:36 GMT",
-    "collected_at": "2026-10-15T23:22:27.718069+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/10/14/nx-s1-6000593/inflation-consumer-prices-cpi-social-security-benefits",
-    "source": "NPR Economy",
-    "title": "Inflation sizzled in September — and Social Security benefits will get a boost",
-    "summary": "Consumer prices in September jumped 3.7% from a year ago.  The Social Security Administration said benefits will increase next year to help keep pace with the rising cost of living.",
-    "link": "https://www.npr.org/2026/10/14/nx-s1-6000593/inflation-consumer-prices-cpi-social-security-benefits",
-    "published": "Wed, 14 Oct 2026 09:33:44 -0400",
-    "collected_at": "2026-10-14T23:31:07.355594+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/10/14/nx-s1-6000584/the-chicago-fed-president-answers-questions-on-inflation-numbers",
-    "source": "NPR Economy",
-    "title": "The Chicago Fed President answers questions on inflation numbers",
-    "summary": "NPR's Scott Detrow speaks with Austan Goolsbee, president of the Federal Reserve Bank of Chicago, about the inflation data that was released on Wednesday.",
-    "link": "https://www.npr.org/2026/10/14/nx-s1-6000584/the-chicago-fed-president-answers-questions-on-inflation-numbers",
-    "published": "Wed, 14 Oct 2026 16:27:56 -0400",
-    "collected_at": "2026-10-14T23:31:07.355578+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "US inflation rises more than expected - here's what is happening with prices",
-    "summary": "The pace of price rises increased to 3.7% in the year to September, driving by higher motor fuel costs.",
-    "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 14 Oct 2026 15:26:14 GMT",
-    "collected_at": "2026-10-14T23:31:07.174793+00:00"
   }
 ]
