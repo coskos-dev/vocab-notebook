@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Who are the winners and losers from the Scottish Budget?",
+    "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+    "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 04 Dec 2026 06:26:00 GMT",
+    "collected_at": "2026-12-04T10:27:39.687664+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Number of billionaires hits record high, banking giant says",
+    "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+    "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 04 Dec 2026 01:51:56 GMT",
+    "collected_at": "2026-12-04T10:27:39.687658+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Why people see totally different social media comments",
+    "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+    "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 04 Dec 2026 00:14:54 GMT",
+    "collected_at": "2026-12-04T10:27:39.687654+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
+    "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+    "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 04 Dec 2026 00:09:49 GMT",
+    "collected_at": "2026-12-04T10:27:39.687650+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
+    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 04 Dec 2026 07:16:32 GMT",
+    "collected_at": "2026-12-04T10:27:39.687646+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Bitcoin hits two-year low over AI encryption fears",
+    "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+    "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 04 Dec 2026 10:09:32 GMT",
+    "collected_at": "2026-12-04T10:27:39.687631+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "The biggest revelations of Jensen Huang's week in Washington",
+    "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 03 Dec 2026 22:51:27 GMT",
+    "collected_at": "2026-12-04T10:27:39.687626+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Upgrade to UK growth outlook but inflation risks remain",
+    "summary": "The OECD says higher energy costs and weather volatility could undermine growth next year.",
+    "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 04 Dec 2026 10:18:39 GMT",
+    "collected_at": "2026-12-04T10:27:39.687608+00:00"
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
@@ -2626,77 +2698,5 @@
     "link": "https://www.npr.org/2026/10/20/nx-s1-5989636/grocery-prices-eggs-coffee-inflation",
     "published": "Tue, 20 Oct 2026 05:00:00 -0400",
     "collected_at": "2026-10-20T23:30:45.902997+00:00"
-  },
-  {
-    "id": "https://www.npr.org/sections/planet-money/2026/10/20/g-s1-148305/what-if-an-ai-bubble-bursts-and-that-accelerates-ai-job-losses",
-    "source": "NPR Economy",
-    "title": "What if an AI bubble bursts — and that accelerates AI job losses?",
-    "summary": "Research on past recessions suggests downturns can accelerate automation. That raises the specter of a double whammy for workers.",
-    "link": "https://www.npr.org/sections/planet-money/2026/10/20/g-s1-148305/what-if-an-ai-bubble-bursts-and-that-accelerates-ai-job-losses",
-    "published": "Tue, 20 Oct 2026 06:30:00 -0400",
-    "collected_at": "2026-10-20T23:30:45.902983+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cmly0qwnlgdvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Union attacks NatWest plans to get workers back to the office",
-    "summary": "The bank says workers will be required to attend the office at least two days a week from February.",
-    "link": "https://www.bbc.co.uk/news/articles/cmly0qwnlgdvo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 20 Oct 2026 14:50:19 GMT",
-    "collected_at": "2026-10-20T23:30:45.651597+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqzrdpkm3g84o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Paddy Power cuts 1,400 jobs and blames betting tax rises",
-    "summary": "The government increased taxes on online casino and sports betting in last year's Budget.",
-    "link": "https://www.bbc.co.uk/news/articles/cqzrdpkm3g84o?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 20 Oct 2026 15:53:13 GMT",
-    "collected_at": "2026-10-20T23:30:45.651589+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c370pzdkw77jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "The tech helping crack decades-old cold cases",
-    "summary": "Investigative genetic genealogy can help hunt down criminals but raises worries over privacy.",
-    "link": "https://www.bbc.co.uk/news/articles/c370pzdkw77jo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 20 Oct 2026 23:13:24 GMT",
-    "collected_at": "2026-10-20T23:30:45.651584+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cm93z1xlgqxqo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Audit regulator looking into Manchester City accounting",
-    "summary": "No formal investigation has started, but the regulator is making inquiries into the case.",
-    "link": "https://www.bbc.co.uk/news/articles/cm93z1xlgqxqo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 20 Oct 2026 20:56:53 GMT",
-    "collected_at": "2026-10-20T23:30:45.651579+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqrkyj13m588o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Trump sued over Canadian tariffs in latest legal challenge",
-    "summary": "The lawsuit argues the White House exceeded its authority in imposing the latest tariffs on the country and caused \"immediate harm to American businesses\".",
-    "link": "https://www.bbc.co.uk/news/articles/cqrkyj13m588o?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 20 Oct 2026 19:30:05 GMT",
-    "collected_at": "2026-10-20T23:30:45.651574+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cvze4wx3elj1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "UK government to make Jackdaw gas field announcement",
-    "summary": "The long-awaited decision about the controversial North Sea field is expected on Wednesday morning.",
-    "link": "https://www.bbc.co.uk/news/articles/cvze4wx3elj1o?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 20 Oct 2026 17:33:42 GMT",
-    "collected_at": "2026-10-20T23:30:45.651569+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cxdd8mm6qy4mo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Google resolves cloud outage affecting UK banks and websites",
-    "summary": "Revolut was one of the hardest hit, with banking services going down for many customers.",
-    "link": "https://www.bbc.co.uk/news/articles/cxdd8mm6qy4mo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 20 Oct 2026 18:03:19 GMT",
-    "collected_at": "2026-10-20T23:30:45.651563+00:00"
   }
 ]
