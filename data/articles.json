@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+    "source": "NPR Economy",
+    "title": "How confidence hurts you (in sports betting)",
+    "summary": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+    "published": "Fri, 04 Dec 2026 07:00:00 -0500",
+    "collected_at": "2026-12-05T02:42:12.322210+00:00"
+  },
+  {
+    "id": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
+    "source": "NPR Economy",
+    "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
+    "summary": "The U.S. job market stalled last month. Employers cut 6,000 jobs in November and job gains for September and October were revised down.",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
+    "published": "Fri, 04 Dec 2026 17:48:50 -0500",
+    "collected_at": "2026-12-05T02:42:12.322195+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Chancellor confirms £1.2bn miners' pension cash move",
+    "summary": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 04 Dec 2026 20:51:29 GMT",
+    "collected_at": "2026-12-05T02:42:12.162236+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "State pension and child maintenance sites back online after cyber-attack",
+    "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
+    "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 04 Dec 2026 19:29:18 GMT",
+    "collected_at": "2026-12-05T02:42:12.162227+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Wall Street to launch all-night share trading",
+    "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+    "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 04 Dec 2026 13:26:00 GMT",
+    "collected_at": "2026-12-05T02:42:12.162211+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+    "summary": "Economists had expected the economy to add 90,000 in the month.",
+    "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 04 Dec 2026 14:59:42 GMT",
+    "collected_at": "2026-12-05T02:42:12.162206+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 05 Dec 2026 02:34:15 GMT",
+    "collected_at": "2026-12-05T02:42:12.162200+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 04 Dec 2026 21:14:42 GMT",
+    "collected_at": "2026-12-05T02:42:12.162181+00:00"
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "title": "Who are the winners and losers from the Scottish Budget?",
@@ -2626,77 +2698,5 @@
     "link": "https://www.bbc.co.uk/news/articles/c6gel2xv4493o?at_medium=RSS&at_campaign=rss",
     "published": "Wed, 21 Oct 2026 10:16:17 GMT",
     "collected_at": "2026-10-21T23:45:58.999805+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cm3wv9pn22e5o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Faisal Islam: Inflation and borrowing figures illustrate chancellor's Budget challenge",
-    "summary": "The economic figures released on Wednesday show the constraints for John Healey as he puts the finishing touches to his Budget.",
-    "link": "https://www.bbc.co.uk/news/articles/cm3wv9pn22e5o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 21 Oct 2026 10:20:15 GMT",
-    "collected_at": "2026-10-21T23:45:58.999797+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cr93z1e87e0do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Why is Elon Musk plotting a mega-merger of SpaceX and Tesla?",
-    "summary": "Musk says there's \"a lot to be gained\" by combining the firms in what would be the biggest merger in history.",
-    "link": "https://www.bbc.co.uk/news/articles/cr93z1e87e0do?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 21 Oct 2026 23:04:03 GMT",
-    "collected_at": "2026-10-21T23:45:58.999792+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cmzxj4e8w44vo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "The grads ditching the UK for a fresh start abroad",
-    "summary": "With graduate jobs hard to come by, more young adults are reported to be considering emigrating.",
-    "link": "https://www.bbc.co.uk/news/articles/cmzxj4e8w44vo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 21 Oct 2026 23:12:06 GMT",
-    "collected_at": "2026-10-21T23:45:58.999786+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c6n049gg75r4o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Airbnb hosts can no longer make guests strip beds and wash dishes under new rules",
-    "summary": "The updated policy will apply to all reservations booked on the accommodation site on or after 20 November.",
-    "link": "https://www.bbc.co.uk/news/articles/c6n049gg75r4o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 21 Oct 2026 22:54:58 GMT",
-    "collected_at": "2026-10-21T23:45:58.999781+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqdr8zxrr3dxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Meta fined $25bn for 'lies' over user data privacy",
-    "summary": "The fine is the largest to date against Facebook's owner, larger than an $18bn deal with California.",
-    "link": "https://www.bbc.co.uk/news/articles/cqdr8zxrr3dxo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 21 Oct 2026 21:49:07 GMT",
-    "collected_at": "2026-10-21T23:45:58.999776+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cmly0lg3w5x2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Websites taken down worldwide as critical cyber-security update issued",
-    "summary": "The vulnerabilities with PHP, a programming language widely used across the internet, have been described as the most significant ever found by AI.",
-    "link": "https://www.bbc.co.uk/news/articles/cmly0lg3w5x2o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 21 Oct 2026 19:54:57 GMT",
-    "collected_at": "2026-10-21T23:45:58.999769+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cm4g1zrl2nrqo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "The \"trillion pound\" oil fund the government believes Britain could have built",
-    "summary": "For the first time, the Treasury calculates how much the UK could have raised by investing North Sea proceeds.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4g1zrl2nrqo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 21 Oct 2026 23:27:05 GMT",
-    "collected_at": "2026-10-21T23:45:58.999750+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/10/20/nx-s1-5989636/grocery-prices-eggs-coffee-inflation",
-    "source": "NPR Economy",
-    "title": "Why these 5 everyday items fluctuate in price at the grocery store",
-    "summary": "Here's what's behind the fluctuating costs of everyday grocery items such as ground beef, eggs and chocolate chip cookies.",
-    "link": "https://www.npr.org/2026/10/20/nx-s1-5989636/grocery-prices-eggs-coffee-inflation",
-    "published": "Tue, 20 Oct 2026 05:00:00 -0400",
-    "collected_at": "2026-10-20T23:30:45.902997+00:00"
   }
 ]
