@@ -1,5 +1,86 @@
 [
   {
+    "id": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
+    "source": "NPR Economy",
+    "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
+    "summary": "Most economists and demographers are warning that U.S. population declines will have severe consequences. The Trump administration is hailing it as a win.",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
+    "published": "Tue, 08 Dec 2026 05:00:00 -0500",
+    "collected_at": "2026-12-09T05:11:10.733807+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "World on borrowed time with AI safety, Microsoft warns",
+    "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+    "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+    "collected_at": "2026-12-09T05:11:10.472133+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+    "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+    "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 15:47:05 GMT",
+    "collected_at": "2026-12-09T05:11:10.472126+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "A resurgence for the soap that grows on trees",
+    "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+    "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 09 Dec 2026 00:00:08 GMT",
+    "collected_at": "2026-12-09T05:11:10.472122+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+    "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+    "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 13:37:16 GMT",
+    "collected_at": "2026-12-09T05:11:10.472117+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Ferrari boss says controversial EV was launched in wrong colour",
+    "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+    "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 09 Dec 2026 04:23:48 GMT",
+    "collected_at": "2026-12-09T05:11:10.472113+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+    "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 09 Dec 2026 01:52:49 GMT",
+    "collected_at": "2026-12-09T05:11:10.472108+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 18:58:15 GMT",
+    "collected_at": "2026-12-09T05:11:10.472103+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+    "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 09 Dec 2026 00:00:11 GMT",
+    "collected_at": "2026-12-09T05:11:10.472081+00:00"
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
@@ -2617,86 +2698,5 @@
     "link": "https://www.bbc.co.uk/news/articles/ck4g1jg4n9dno?at_medium=RSS&at_campaign=rss",
     "published": "Fri, 23 Oct 2026 23:11:31 GMT",
     "collected_at": "2026-10-25T22:52:39.453597+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqy8ljkle97ro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Rosebank: Life on the oil field at the centre of a political storm",
-    "summary": "Scotland editor James Cook finds out what life is like on board a ship in an untapped oil field awaiting its fate.",
-    "link": "https://www.bbc.co.uk/news/articles/cqy8ljkle97ro?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 25 Oct 2026 07:15:38 GMT",
-    "collected_at": "2026-10-25T22:52:39.453592+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/ckjwe90z56ewo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Will a new code end 'rip-off parking charges'?",
-    "summary": "The prime minister says a new code will end \"rip-off parking charges\" - but will it work?",
-    "link": "https://www.bbc.co.uk/news/articles/ckjwe90z56ewo?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 25 Oct 2026 07:05:30 GMT",
-    "collected_at": "2026-10-25T22:52:39.453587+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqm24j9y9zn7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Budget to include £1bn for social and affordable housing",
-    "summary": "The move will take funding for the 10-year programme to more than £40bn.",
-    "link": "https://www.bbc.co.uk/news/articles/cqm24j9y9zn7o?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 25 Oct 2026 10:03:17 GMT",
-    "collected_at": "2026-10-25T22:52:39.453580+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c65yn9p55np2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Four ways Labour could raise money in the Budget without hiking income tax",
-    "summary": "Chancellor John Healey may need to raise money to boost his fiscal headroom - BBC Verify examines what options could be on the table.",
-    "link": "https://www.bbc.co.uk/news/articles/c65yn9p55np2o?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 25 Oct 2026 06:00:15 GMT",
-    "collected_at": "2026-10-25T22:52:39.453565+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/10/24/nx-s1-6013402/ai-panic-and-market-volatility-are-the-stock-markets-big-gains-unsustainable",
-    "source": "NPR Economy",
-    "title": "AI panic and market volatility: Are the stock market's big gains unsustainable?",
-    "summary": "Stock markets are being hit by intense periods of volatility that are raising concerns about whether the big gains seen over the past four years can be sustained. Fears about AI are a big reason.",
-    "link": "https://www.npr.org/2026/10/24/nx-s1-6013402/ai-panic-and-market-volatility-are-the-stock-markets-big-gains-unsustainable",
-    "published": "Sat, 24 Oct 2026 07:42:12 -0400",
-    "collected_at": "2026-10-24T22:46:01.649191+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/10/24/nx-s1-6011193/trade-tariffs-cause-whiplash-at-port-milwaukee",
-    "source": "NPR Economy",
-    "title": "Trade tariffs cause whiplash at Port Milwaukee",
-    "summary": "Sacha Pfeiffer visits Port Milwaukee to see how President Trump's tariffs have affected the flow of goods and impacted the regional economy.",
-    "link": "https://www.npr.org/2026/10/24/nx-s1-6011193/trade-tariffs-cause-whiplash-at-port-milwaukee",
-    "published": "Sat, 24 Oct 2026 17:20:55 -0400",
-    "collected_at": "2026-10-24T22:46:01.649176+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqdjv8xllvyyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "UK to invest £100m in 'world first' AI Biosecurity Lab",
-    "summary": "The chancellor will unveil AI spending aimed at shoring up the UK's defences in Wednesday's Budget.",
-    "link": "https://www.bbc.co.uk/news/articles/cqdjv8xllvyyo?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 24 Oct 2026 00:05:45 GMT",
-    "collected_at": "2026-10-24T22:46:01.416021+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c3gr84w85glyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "How does the UK state pension compare with other countries?",
-    "summary": "Do British pensioners have it better or worse than those in other countries?",
-    "link": "https://www.bbc.co.uk/news/articles/c3gr84w85glyo?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 24 Oct 2026 00:09:12 GMT",
-    "collected_at": "2026-10-24T22:46:01.416000+00:00"
-  },
-  {
-    "id": "https://www.npr.org/sections/planet-money/2026/10/23/nx-s1-6012726/why-meta-is-charging-to-post-more-hyperlinks",
-    "source": "NPR Economy",
-    "title": "Why Meta is charging to post more hyperlinks",
-    "summary": "Social media sites aren't the biggest fans of people leaving via hyperlinks. In fact, Meta has made it subscription-worthy for a Facebook Page to post more than two hyperlinks per month. What's the rationale for companies want to keep you on their site?",
-    "link": "https://www.npr.org/sections/planet-money/2026/10/23/nx-s1-6012726/why-meta-is-charging-to-post-more-hyperlinks",
-    "published": "Fri, 23 Oct 2026 07:00:00 -0400",
-    "collected_at": "2026-10-23T23:36:48.271264+00:00"
   }
 ]
