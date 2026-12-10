@@ -1,5 +1,104 @@
 [
   {
+    "id": "https://www.npr.org/2026/12/09/nx-s1-6069618/there-are-a-record-number-of-billionaires-in-the-world-whats-behind-the-boom",
+    "source": "NPR Economy",
+    "title": "There are a record number of billionaires in the world. What's behind the boom?",
+    "summary": "NPR's Leila Fadel speaks with Boston College law professor Ray Madoff about what's driving a record number of billionaires in the world, according to the bank UBS.",
+    "link": "https://www.npr.org/2026/12/09/nx-s1-6069618/there-are-a-record-number-of-billionaires-in-the-world-whats-behind-the-boom",
+    "published": "Wed, 09 Dec 2026 04:40:52 -0500",
+    "collected_at": "2026-12-10T09:05:32.017120+00:00"
+  },
+  {
+    "id": "https://www.npr.org/2026/12/09/nx-s1-6069525/how-the-fed-raising-rates-might-affect-the-economy",
+    "source": "NPR Economy",
+    "title": "How the Fed raising rates might affect the economy",
+    "summary": "NPR's A Martinez speaks with Jason Furman, former chairman of the Council of Economic Advisers, about potential repercussions if the Federal Reserve raises its benchmark interest rate.",
+    "link": "https://www.npr.org/2026/12/09/nx-s1-6069525/how-the-fed-raising-rates-might-affect-the-economy",
+    "published": "Wed, 09 Dec 2026 04:41:00 -0500",
+    "collected_at": "2026-12-10T09:05:32.017116+00:00"
+  },
+  {
+    "id": "https://www.npr.org/2026/12/09/nx-s1-6069514/federal-reserve-expected-to-raise-interest-rates",
+    "source": "NPR Economy",
+    "title": "Federal Reserve expected to raise interest rates",
+    "summary": "The Federal Reserve is expected to raise interest rates Wednesday in an effort to combat inflation. The move could make borrowing money for a car or carrying a balance on a credit card more expensive.",
+    "link": "https://www.npr.org/2026/12/09/nx-s1-6069514/federal-reserve-expected-to-raise-interest-rates",
+    "published": "Wed, 09 Dec 2026 04:41:04 -0500",
+    "collected_at": "2026-12-10T09:05:32.017113+00:00"
+  },
+  {
+    "id": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+    "source": "NPR Economy",
+    "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+    "summary": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates.",
+    "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+    "published": "Wed, 09 Dec 2026 14:05:41 -0500",
+    "collected_at": "2026-12-10T09:05:32.017102+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Can $34,000 buy you a decent job in China? This family thought so",
+    "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+    "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 09 Dec 2026 23:05:22 GMT",
+    "collected_at": "2026-12-10T09:05:31.721224+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+    "summary": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+    "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 10 Dec 2026 00:00:10 GMT",
+    "collected_at": "2026-12-10T09:05:31.721221+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+    "summary": "Other personal information including names and dates of birth was compromised in the incident.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 09 Dec 2026 19:19:54 GMT",
+    "collected_at": "2026-12-10T09:05:31.721218+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+    "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 09 Dec 2026 19:05:08 GMT",
+    "collected_at": "2026-12-10T09:05:31.721215+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+    "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 09 Dec 2026 21:02:37 GMT",
+    "collected_at": "2026-12-10T09:05:31.721212+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+    "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+    "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 10 Dec 2026 08:18:07 GMT",
+    "collected_at": "2026-12-10T09:05:31.721208+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+    "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+    "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 10 Dec 2026 03:59:52 GMT",
+    "collected_at": "2026-12-10T09:05:31.721193+00:00"
+  },
+  {
     "id": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
     "source": "NPR Economy",
     "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
@@ -2599,104 +2698,5 @@
     "link": "https://www.bbc.co.uk/news/articles/ck1exgejq3xvo?at_medium=RSS&at_campaign=rss",
     "published": "Wed, 28 Oct 2026 00:01:10 GMT",
     "collected_at": "2026-10-28T00:07:01.514939+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c5rmy84np001o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Rise in sales of radios and tinned foods, say retailers, after call to stock up",
-    "summary": "Figures obtained by BBC Newsnight show large spikes in sales of torches, radios and power banks.",
-    "link": "https://www.bbc.co.uk/news/articles/c5rmy84np001o?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 27 Oct 2026 06:33:11 GMT",
-    "collected_at": "2026-10-28T00:07:01.514934+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cwvg0ddz1z77o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Donald Trump's biggest economic problem looks strangely familiar",
-    "summary": "Donald Trump heads into the US midterm elections with an issue similar to his political foe Joe Biden.",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg0ddz1z77o?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 27 Oct 2026 06:01:11 GMT",
-    "collected_at": "2026-10-28T00:07:01.514929+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cr20wzwyzl1qo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "China's families are now supporting more old people than kids",
-    "summary": "The latest figures mark a major milestone as Beijing grapples with an ageing population.",
-    "link": "https://www.bbc.co.uk/news/articles/cr20wzwyzl1qo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 27 Oct 2026 23:16:08 GMT",
-    "collected_at": "2026-10-28T00:07:01.514923+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cq2e9we7w2ejo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Big, noisy and coming to a town near you - why the data centre backlash is growing",
-    "summary": "Data centres are the lifeblood of our digital world, but there are growing concerns about their environmental impact. The BBC explores their rise in charts.",
-    "link": "https://www.bbc.co.uk/news/articles/cq2e9we7w2ejo?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 25 Oct 2026 23:44:34 GMT",
-    "collected_at": "2026-10-27T00:07:06.384430+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/ck87z4ng2l03o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Healey's Budget needs to sustain the stronger economy through gathering clouds",
-    "summary": "The economic is positive now but come January things could become trickier for the Labour government",
-    "link": "https://www.bbc.co.uk/news/articles/ck87z4ng2l03o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 26 Oct 2026 00:26:49 GMT",
-    "collected_at": "2026-10-27T00:07:06.384418+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/ck98zp7zeq65o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Healey to shield low-income pensioners from income tax in the Budget",
-    "summary": "Changes are needed to prevent the full, flat-rate state pension becoming liable for income tax after it rises in April.",
-    "link": "https://www.bbc.co.uk/news/articles/ck98zp7zeq65o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 26 Oct 2026 10:28:12 GMT",
-    "collected_at": "2026-10-27T00:07:06.384413+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cwn8d7g29vd9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Anthropic's blockbuster share listing - 5 surprising things we now know",
-    "summary": "Anthropic’s IPO prospectus is 355 pages and full of never before disclosed company information.",
-    "link": "https://www.bbc.co.uk/news/articles/cwn8d7g29vd9o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 26 Oct 2026 19:57:23 GMT",
-    "collected_at": "2026-10-27T00:07:06.384409+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cq398p1wd1evo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Anthropic warns of 'catastrophic risk' to humankind ahead of blockbuster share listing",
-    "summary": "The company will be the first true artificial intelligence company to go public as tech firms continue to invest heavily in AI.",
-    "link": "https://www.bbc.co.uk/news/articles/cq398p1wd1evo?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 26 Oct 2026 16:27:17 GMT",
-    "collected_at": "2026-10-27T00:07:06.384403+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c6d93gq1xdgno?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Healey vows cheaper marmalade and gherkins in pre-Budget package of 'everyday fixes'",
-    "summary": "The chancellor will axe tariffs on some staples as part of plans to give households \"breathing space\".",
-    "link": "https://www.bbc.co.uk/news/articles/c6d93gq1xdgno?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 26 Oct 2026 22:30:02 GMT",
-    "collected_at": "2026-10-27T00:07:06.384397+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cmx235r9wr3yo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "'I'm a single mum on £41,000 and limit my weekly shop to £40.' What do you want from the Budget?",
-    "summary": "People earning from £380 a month to £150,000 a year tell the BBC what they want to see in this year's Budget.",
-    "link": "https://www.bbc.co.uk/news/articles/cmx235r9wr3yo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 27 Oct 2026 00:01:00 GMT",
-    "collected_at": "2026-10-27T00:07:06.384379+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/ck4g1jg4n9dno?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Are California voters about to impose 'world's first' tax on billionaires?",
-    "summary": "Voters are about to decide if the mega-rich among them should hand over billions of dollars to pay for improvements to healthcare.",
-    "link": "https://www.bbc.co.uk/news/articles/ck4g1jg4n9dno?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 23 Oct 2026 23:11:31 GMT",
-    "collected_at": "2026-10-25T22:52:39.453597+00:00"
   }
 ]
