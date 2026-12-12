@@ -1,5 +1,50 @@
 [
   {
+    "id": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report",
+    "source": "NPR Economy",
+    "title": "Economist discusses latest Consumer Price Index report",
+    "summary": "NPR's Steve Inskeep speaks with economist Ken Rogoff about the Consumer Price Index inflation report released Thursday.",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report",
+    "published": "Fri, 11 Dec 2026 06:38:54 -0500",
+    "collected_at": "2026-12-12T10:48:03.856301+00:00"
+  },
+  {
+    "id": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
+    "source": "NPR Economy",
+    "title": "Will this law lower your electricity bill?",
+    "summary": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
+    "published": "Fri, 11 Dec 2026 07:00:00 -0500",
+    "collected_at": "2026-12-12T10:48:03.856290+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+    "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+    "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 11 Dec 2026 13:53:36 GMT",
+    "collected_at": "2026-12-12T10:48:03.488182+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+    "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 11 Dec 2026 21:49:15 GMT",
+    "collected_at": "2026-12-12T10:48:03.488162+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 12 Dec 2026 07:37:42 GMT",
+    "collected_at": "2026-12-12T10:48:03.488142+00:00"
+  },
+  {
     "id": "https://www.npr.org/2026/12/09/nx-s1-6069618/global-billionaires-wealth-ubs-report-2026",
     "source": "NPR Economy",
     "title": "The world's billionaires are getting richer. What does that mean for everyone else?",
@@ -2653,50 +2698,5 @@
     "link": "https://www.bbc.co.uk/news/articles/cmwy9qe5r1z3o?at_medium=RSS&at_campaign=rss",
     "published": "Fri, 30 Oct 2026 00:00:35 GMT",
     "collected_at": "2026-10-30T00:28:39.212041+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cwx283zynnv3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Faisal Islam: This Budget was micro and that was deliberate",
-    "summary": "Chancellor John Healey's plans fall short of radical action to create a promised new economic model.",
-    "link": "https://www.bbc.co.uk/news/articles/cwx283zynnv3o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 29 Oct 2026 15:48:44 GMT",
-    "collected_at": "2026-10-30T00:28:39.212038+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c6z7x8214np7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "'Painful' years ahead, think tanks warn, as living standards set to fall",
-    "summary": "Budget forecasts show growth in living standards grinding almost to a halt.",
-    "link": "https://www.bbc.co.uk/news/articles/c6z7x8214np7o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 29 Oct 2026 13:19:24 GMT",
-    "collected_at": "2026-10-30T00:28:39.212035+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "US interest rates held steady and economy grows - what it means for you",
-    "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-    "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 29 Oct 2026 17:15:05 GMT",
-    "collected_at": "2026-10-30T00:28:39.212032+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqrky1p4dlm7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Burnham 'ready to support' Poundland staff as retailer faces collapse",
-    "summary": "Poundland's bosses are filing a notice of intention to appoint administrators to the business.",
-    "link": "https://www.bbc.co.uk/news/articles/cqrky1p4dlm7o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 29 Oct 2026 19:11:10 GMT",
-    "collected_at": "2026-10-30T00:28:39.212028+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cm9qzdqpxy48o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Google value plunges by $500bn as AI fears rattle Wall Street",
-    "summary": "Google spooked investors so badly that its stock hit a six-month low, after it revealed its AI search summaries were affecting ad revenue.",
-    "link": "https://www.bbc.co.uk/news/articles/cm9qzdqpxy48o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 29 Oct 2026 22:17:52 GMT",
-    "collected_at": "2026-10-30T00:28:39.212007+00:00"
   }
 ]
