@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Lego owner set to take over UK theme park giant",
+    "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 12 Dec 2026 07:25:38 GMT",
+    "collected_at": "2026-12-13T08:55:21.543579+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "How to keep your parcels safe from thieves ahead of Christmas",
+    "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+    "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 13 Dec 2026 01:30:35 GMT",
+    "collected_at": "2026-12-13T08:55:21.543548+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+    "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+    "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 13 Dec 2026 00:27:57 GMT",
+    "collected_at": "2026-12-13T08:55:21.543542+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Palace warning over Andrew bankers' North Korea links",
+    "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+    "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 13 Dec 2026 06:01:25 GMT",
+    "collected_at": "2026-12-13T08:55:21.543520+00:00"
+  },
+  {
     "id": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report",
     "source": "NPR Economy",
     "title": "Economist discusses latest Consumer Price Index report",
@@ -2662,41 +2698,5 @@
     "link": "https://www.npr.org/2026/10/29/nx-s1-6020539/two-reports-give-insight-on-the-economy-ahead-of-election-day",
     "published": "Thu, 29 Oct 2026 04:45:27 -0400",
     "collected_at": "2026-10-30T00:28:39.473521+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/10/29/nx-s1-6021008/economy-gdp-inflation-midterms-voters-affordability",
-    "source": "NPR Economy",
-    "title": "With days to go before the midterms, data shows the U.S. economy is doing well",
-    "summary": "GDP grew at an annual rate of 3.4% in the third quarter in the last major read on the economy ahead of the midterm elections — but many Americans continue to struggle with affordability.",
-    "link": "https://www.npr.org/2026/10/29/nx-s1-6021008/economy-gdp-inflation-midterms-voters-affordability",
-    "published": "Thu, 29 Oct 2026 09:05:03 -0400",
-    "collected_at": "2026-10-30T00:28:39.473516+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/10/29/nx-s1-6022198/the-numbers-say-the-u-s-economy-is-strong-these-americans-arent-feeling-it",
-    "source": "NPR Economy",
-    "title": "The numbers say the U.S. economy is strong. These Americans aren't feeling it",
-    "summary": "The latest data from the Commerce Department reveals a strong economy. But Americans say they're not feeling that.",
-    "link": "https://www.npr.org/2026/10/29/nx-s1-6022198/the-numbers-say-the-u-s-economy-is-strong-these-americans-arent-feeling-it",
-    "published": "Thu, 29 Oct 2026 16:28:31 -0400",
-    "collected_at": "2026-10-30T00:28:39.473499+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cr5yn9zwnp3qo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Bereaved families will not face tax bill over pension delays under new rules",
-    "summary": "Campaigners had warned some families could face an unfair financial penalty because of delays which were not their fault.",
-    "link": "https://www.bbc.co.uk/news/articles/cr5yn9zwnp3qo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 29 Oct 2026 15:18:04 GMT",
-    "collected_at": "2026-10-30T00:28:39.212044+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cmwy9qe5r1z3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "From workshops to the catwalk - why mended clothes are going mainstream",
-    "summary": "A new generation is embracing eye-catching patching and visible mends.",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy9qe5r1z3o?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 30 Oct 2026 00:00:35 GMT",
-    "collected_at": "2026-10-30T00:28:39.212041+00:00"
   }
 ]
