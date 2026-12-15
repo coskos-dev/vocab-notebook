@@ -1,5 +1,86 @@
 [
   {
+    "id": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+    "source": "NPR Economy",
+    "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+    "summary": "A sweeping study of nearly <em>10 million</em> American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+    "published": "Tue, 15 Dec 2026 06:30:00 -0500",
+    "collected_at": "2026-12-15T15:09:25.089198+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "UK electric vehicle sales target to be cut by government",
+    "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+    "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 13:31:51 GMT",
+    "collected_at": "2026-12-15T15:09:24.934797+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
+    "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
+    "link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 13:46:54 GMT",
+    "collected_at": "2026-12-15T15:09:24.934790+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Will the Nvidia scandal help rival chip makers?",
+    "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+    "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 00:03:13 GMT",
+    "collected_at": "2026-12-15T15:09:24.934785+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "I can do Christmas dinner for under £20 with yellow sticker deals - it's a huge saving",
+    "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+    "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 00:55:35 GMT",
+    "collected_at": "2026-12-15T15:09:24.934781+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Tesla's self-driving system approved for whole of EU",
+    "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+    "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 14:06:38 GMT",
+    "collected_at": "2026-12-15T15:09:24.934777+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+    "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
+    "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 08:44:20 GMT",
+    "collected_at": "2026-12-15T15:09:24.934774+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+    "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+    "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 13:58:14 GMT",
+    "collected_at": "2026-12-15T15:09:24.934769+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+    "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 13:07:23 GMT",
+    "collected_at": "2026-12-15T15:09:24.934752+00:00"
+  },
+  {
     "id": "https://www.npr.org/2026/12/13/nx-s1-6069511/crypto-and-private-equity-could-come-to-your-401k-under-new-labor-department-rule",
     "source": "NPR Economy",
     "title": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
@@ -2617,86 +2698,5 @@
     "link": "https://www.bbc.co.uk/news/articles/ckpdg3ql4169o?at_medium=RSS&at_campaign=rss",
     "published": "Sun, 01 Nov 2026 13:11:37 GMT",
     "collected_at": "2026-11-01T23:59:35.865432+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/ckjwez8g5dyeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "No more washing up: How Airbnb's new house rules have divided hosts and guests",
-    "summary": "Airbnb hosts must stop asking guests to wash-up or take out bins under rules coming into force in November.",
-    "link": "https://www.bbc.co.uk/news/articles/ckjwez8g5dyeo?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 01 Nov 2026 00:17:05 GMT",
-    "collected_at": "2026-11-01T23:59:35.865426+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c6rry8x9d9qko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Thousands of jobs at Virgin Media O2 to be cut",
-    "summary": "The broadband provider has not finalised the number of roles to be axed but it will likely be a sizeable chunk of its workforce, the BBC understands.",
-    "link": "https://www.bbc.co.uk/news/articles/c6rry8x9d9qko?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 01 Nov 2026 16:57:14 GMT",
-    "collected_at": "2026-11-01T23:59:35.865420+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/crpdgp4y017go?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Don't get caught out by new Buy Now Pay Later rules",
-    "summary": "New affordability checks mean you could be blocked from using Buy Now Pay Later but here are ways to avoid it.",
-    "link": "https://www.bbc.co.uk/news/articles/crpdgp4y017go?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 01 Nov 2026 23:34:49 GMT",
-    "collected_at": "2026-11-01T23:59:35.865398+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/10/31/nx-s1-5992790/data-centers-west-virginia-skiing-dark-skies",
-    "source": "NPR Economy",
-    "title": "Plans for a data center threaten scenic wilderness and dark skies in West Virginia",
-    "summary": "Residents are fighting back against plans for a project that would span thousands of acres near the Monongahela National Forest and popular outdoor recreation, ski areas and dark sky sites.",
-    "link": "https://www.npr.org/2026/10/31/nx-s1-5992790/data-centers-west-virginia-skiing-dark-skies",
-    "published": "Sat, 31 Oct 2026 05:00:00 -0400",
-    "collected_at": "2026-10-31T23:49:26.684621+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/10/31/nx-s1-6022285/mixed-economic-forecast-weighs-heavy-ahead-of-midterms",
-    "source": "NPR Economy",
-    "title": "Mixed economic forecast weighs heavy ahead of midterms",
-    "summary": "There was a mixed Halloween bag of economic news this week. GDP growth is up, but so are prices.  For now at least, interest rates are staying the same.  What does that mean for the midterm elections?",
-    "link": "https://www.npr.org/2026/10/31/nx-s1-6022285/mixed-economic-forecast-weighs-heavy-ahead-of-midterms",
-    "published": "Sat, 31 Oct 2026 17:14:35 -0400",
-    "collected_at": "2026-10-31T23:49:26.684590+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/10/27/nx-s1-6015161/michigan-midterm-elections-trump-tariffs-canadian-steel",
-    "source": "NPR Economy",
-    "title": "Trump's tariffs are costing this Michigan couple. They still hope they'll pay off",
-    "summary": "A Detroit couple whose livelihoods are tied to manufacturing and cross-border trade are feeling the costs of Trump's tariffs. But they still hope American industry will benefit.",
-    "link": "https://www.npr.org/2026/10/27/nx-s1-6015161/michigan-midterm-elections-trump-tariffs-canadian-steel",
-    "published": "Tue, 27 Oct 2026 04:48:12 -0400",
-    "collected_at": "2026-10-31T00:12:43.770910+00:00"
-  },
-  {
-    "id": "https://www.npr.org/sections/planet-money/2026/10/30/nx-s1-6022515/the-two-most-interesting-risks-to-anthropic",
-    "source": "NPR Economy",
-    "title": "The two most interesting risks to Anthropic",
-    "summary": "Anthropic gave a 94-page list of risk factors in its S-1 this week. Two of them stood out.",
-    "link": "https://www.npr.org/sections/planet-money/2026/10/30/nx-s1-6022515/the-two-most-interesting-risks-to-anthropic",
-    "published": "Fri, 30 Oct 2026 07:00:00 -0400",
-    "collected_at": "2026-10-31T00:12:43.770867+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/ckzd623pldqgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Yorkshire Water boss resigns after firm downgraded",
-    "summary": "Nicola Shaw, who has led the company since 2022, will step down in January, it is announced.",
-    "link": "https://www.bbc.co.uk/news/articles/ckzd623pldqgo?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 30 Oct 2026 16:04:55 GMT",
-    "collected_at": "2026-10-31T00:12:43.721914+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cm9qz428nnljo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "How video game remakes tap the power of nostalgia",
-    "summary": "Video games are good at triggering nostalgia, a key reason why classic games keep getting remade.",
-    "link": "https://www.bbc.co.uk/news/articles/cm9qz428nnljo?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 30 Oct 2026 07:45:00 GMT",
-    "collected_at": "2026-10-31T00:12:43.721901+00:00"
   }
 ]
