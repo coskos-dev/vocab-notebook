@@ -1,5 +1,86 @@
 [
   {
+    "id": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+    "source": "NPR Economy",
+    "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+    "summary": "A sweeping study of nearly <em>10 million</em> American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+    "published": "Wed, 16 Dec 2026 06:00:00 -0500",
+    "collected_at": "2026-12-17T01:38:48.682045+00:00"
+  },
+  {
+    "id": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+    "source": "NPR Economy",
+    "title": "How is Russia punching above its economic weight?",
+    "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+    "published": "Wed, 16 Dec 2026 17:54:29 -0500",
+    "collected_at": "2026-12-17T01:38:48.682034+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+    "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 01:19:32 GMT",
+    "collected_at": "2026-12-17T01:38:48.635506+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "New BBC licence fee plan for every household set out by culture secretary",
+    "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+    "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 16 Dec 2026 21:27:42 GMT",
+    "collected_at": "2026-12-17T01:38:48.635500+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+    "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+    "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 16 Dec 2026 21:15:58 GMT",
+    "collected_at": "2026-12-17T01:38:48.635492+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+    "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 00:18:13 GMT",
+    "collected_at": "2026-12-17T01:38:48.635488+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+    "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+    "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 00:10:30 GMT",
+    "collected_at": "2026-12-17T01:38:48.635483+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+    "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+    "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 16 Dec 2026 22:31:12 GMT",
+    "collected_at": "2026-12-17T01:38:48.635478+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Interest rate vote on knife-edge ahead of decision",
+    "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 00:07:29 GMT",
+    "collected_at": "2026-12-17T01:38:48.635462+00:00"
+  },
+  {
     "id": "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
     "source": "NPR Economy",
     "title": "Despite near-record taxpayer subsidies, farmers scrape by",
@@ -2617,86 +2698,5 @@
     "link": "https://www.bbc.co.uk/news/articles/c6vg0xzd0ln4o?at_medium=RSS&at_campaign=rss",
     "published": "Tue, 03 Nov 2026 15:12:35 GMT",
     "collected_at": "2026-11-04T00:56:57.673718+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c820vz6wyp65o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Graduates are managing AI - but are they learning much else?",
-    "summary": "Graduates are spending more time managing AI, but are they missing out on other work experience?",
-    "link": "https://www.bbc.co.uk/news/articles/c820vz6wyp65o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 04 Nov 2026 00:04:35 GMT",
-    "collected_at": "2026-11-04T00:56:57.673713+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqrky5nxxn4po?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Drivers may get compensation offers before car finance saga ends",
-    "summary": "The regulator says it supports lenders offering early compensation offers, as long as they are fair.",
-    "link": "https://www.bbc.co.uk/news/articles/cqrky5nxxn4po?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 03 Nov 2026 11:56:31 GMT",
-    "collected_at": "2026-11-04T00:56:57.673708+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cw77pg7neydmo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Canva announces major job cuts after 'our hardest year yet'",
-    "summary": "CEO Melanie Perkins says more than 1,000 staff will either lose their jobs or be asked to change roles.",
-    "link": "https://www.bbc.co.uk/news/articles/cw77pg7neydmo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 04 Nov 2026 00:09:35 GMT",
-    "collected_at": "2026-11-04T00:56:57.673703+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/ck5ynwz9gy67o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Binance says fake job interviews used as part of $6.3bn crypto hack",
-    "summary": "An engineer was contacted through a legitimate job-hunting platform and invited to bogus job interviews with fake company representatives, Binance says.",
-    "link": "https://www.bbc.co.uk/news/articles/ck5ynwz9gy67o?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 03 Nov 2026 16:19:29 GMT",
-    "collected_at": "2026-11-04T00:56:57.673697+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/ck240mm3e42do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Poundland supplier 'will lose millions' if retailer collapses",
-    "summary": "One of Poundland's suppliers will lose millions if it collapses, while other suppliers have said they would go under.",
-    "link": "https://www.bbc.co.uk/news/articles/ck240mm3e42do?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 04 Nov 2026 00:03:17 GMT",
-    "collected_at": "2026-11-04T00:56:57.673674+00:00"
-  },
-  {
-    "id": "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
-    "source": "NPR Economy",
-    "title": "Two economists studied California's billionaire tax. They reached wildly different conclusions",
-    "summary": "What happens in California could shape how America taxes the superrich. But will its billionaire tax fill state coffers — or drain them?",
-    "link": "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
-    "published": "Mon, 02 Nov 2026 06:30:00 -0500",
-    "collected_at": "2026-11-03T02:41:53.023007+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cwj34gdmnly4o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Binance users withdraw $3.6bn after largest-ever crypto hack",
-    "summary": "The exchange froze transactions following the incident which has been linked to a North Korean group.",
-    "link": "https://www.bbc.co.uk/news/articles/cwj34gdmnly4o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 02 Nov 2026 07:42:33 GMT",
-    "collected_at": "2026-11-03T02:41:52.709067+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cm86zdp2ygqno?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "From scooters to shampoo - the people saving hundreds from dumpster diving",
-    "summary": "The men and women who rummage through commercial bins to take clothes and other items.",
-    "link": "https://www.bbc.co.uk/news/articles/cm86zdp2ygqno?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 03 Nov 2026 00:41:36 GMT",
-    "collected_at": "2026-11-03T02:41:52.709060+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/ck1wv1j0xgywo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Poundland's former owner offers to invest as minister prepares to meet board",
-    "summary": "Wolverhampton's Steve Smith said he wants to put some money back into the firm he started.",
-    "link": "https://www.bbc.co.uk/news/articles/ck1wv1j0xgywo?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 02 Nov 2026 13:40:36 GMT",
-    "collected_at": "2026-11-03T02:41:52.709056+00:00"
   }
 ]
