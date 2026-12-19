@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
+    "source": "NPR Economy",
+    "title": "Buy now, pay later loans being used more and more for groceries",
+    "summary": "With high food prices and the availability of \"buy now, pay later\" loans, more U.S. consumers are paying their grocery bills in installments.",
+    "link": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
+    "published": "Sat, 19 Dec 2026 17:19:17 -0500",
+    "collected_at": "2026-12-19T23:37:25.640691+00:00"
+  },
+  {
     "id": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
     "source": "NPR Economy",
     "title": "How does parental leave affect consumption habits?",
@@ -2689,14 +2698,5 @@
     "link": "https://www.npr.org/2026/11/05/nx-s1-6022491/real-estate-all-cash-offer",
     "published": "Thu, 05 Nov 2026 10:00:00 -0500",
     "collected_at": "2026-11-06T01:14:02.177746+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/11/05/nx-s1-6029335/voters-are-fed-up-with-high-prices-heres-what-the-new-congress-could-do-to-help",
-    "source": "NPR Economy",
-    "title": "Voters are fed up with high prices. Here's what the new Congress could do to help",
-    "summary": "Democrats achieved stunning midterm victories. The party will take control of Congress next year. What does it mean for the economy?",
-    "link": "https://www.npr.org/2026/11/05/nx-s1-6029335/voters-are-fed-up-with-high-prices-heres-what-the-new-congress-could-do-to-help",
-    "published": "Thu, 05 Nov 2026 18:06:15 -0500",
-    "collected_at": "2026-11-06T01:14:02.177740+00:00"
   }
 ]
