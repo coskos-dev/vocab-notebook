@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Iran bans sale of GTA 6 over violence and nudity",
+    "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+    "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 20 Dec 2026 09:37:08 GMT",
+    "collected_at": "2026-12-20T23:59:58.429186+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "I asked an AI bot to make my phone calls. Here's what happened",
+    "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+    "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 20 Dec 2026 00:40:33 GMT",
+    "collected_at": "2026-12-20T23:59:58.429172+00:00"
+  },
+  {
     "id": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
     "source": "NPR Economy",
     "title": "Buy now, pay later loans being used more and more for groceries",
@@ -2680,23 +2698,5 @@
     "link": "https://www.bbc.co.uk/news/articles/c35ynnpzdq51o?at_medium=RSS&at_campaign=rss",
     "published": "Fri, 06 Nov 2026 21:06:25 GMT",
     "collected_at": "2026-11-07T00:27:58.530454+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/11/05/nx-s1-5992908/libraries-and-cost-of-living",
-    "source": "NPR Economy",
-    "title": "As budgets tighten, people are breaking out their library cards",
-    "summary": "Some Americans squeezed by high prices are relying more on their local libraries for things like books, streaming services and high-priced items like musical instruments and sewing machines.",
-    "link": "https://www.npr.org/2026/11/05/nx-s1-5992908/libraries-and-cost-of-living",
-    "published": "Thu, 05 Nov 2026 05:00:00 -0500",
-    "collected_at": "2026-11-06T01:14:02.177751+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/11/05/nx-s1-6022491/real-estate-all-cash-offer",
-    "source": "NPR Economy",
-    "title": "First-time homebuyers remain scarce, but a record share of them pay all cash",
-    "summary": "A new report finds generational wealth is widening the divide between homebuyers and those priced out. The median age of first-time buyers also remains at a record high.",
-    "link": "https://www.npr.org/2026/11/05/nx-s1-6022491/real-estate-all-cash-offer",
-    "published": "Thu, 05 Nov 2026 10:00:00 -0500",
-    "collected_at": "2026-11-06T01:14:02.177746+00:00"
   }
 ]
