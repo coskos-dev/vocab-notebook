@@ -1,5 +1,68 @@
 [
   {
+    "id": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
+    "source": "NPR Economy",
+    "title": "Economist discusses the record spending expected this holiday season",
+    "summary": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
+    "published": "Thu, 24 Dec 2026 04:46:41 -0500",
+    "collected_at": "2026-12-25T00:55:58.546660+00:00"
+  },
+  {
+    "id": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+    "source": "NPR Economy",
+    "title": "How this year's spending compares to previous years and predictions for the future",
+    "summary": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+    "published": "Thu, 24 Dec 2026 04:46:52 -0500",
+    "collected_at": "2026-12-25T00:55:58.546646+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 24 Dec 2026 03:20:17 GMT",
+    "collected_at": "2026-12-25T00:55:58.350977+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Giant airship company goes into administration",
+    "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+    "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 24 Dec 2026 13:34:28 GMT",
+    "collected_at": "2026-12-25T00:55:58.350969+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Demand for cash jumps in Canada after cyber-attack warning",
+    "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 24 Dec 2026 19:16:27 GMT",
+    "collected_at": "2026-12-25T00:55:58.350966+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 24 Dec 2026 16:40:54 GMT",
+    "collected_at": "2026-12-25T00:55:58.350958+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+    "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+    "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 24 Dec 2026 15:28:06 GMT",
+    "collected_at": "2026-12-25T00:55:58.350939+00:00"
+  },
+  {
     "id": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
     "source": "NPR Economy",
     "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
@@ -2635,68 +2698,5 @@
     "link": "https://www.bbc.co.uk/news/articles/cqev3vl4ek33o?at_medium=RSS&at_campaign=rss",
     "published": "Tue, 10 Nov 2026 15:10:20 GMT",
     "collected_at": "2026-11-11T00:56:07.166412+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/crpdgd723x2zo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Claude chatbot maker set for $1.3tn stock market debut despite 'catastrophic' AI warning",
-    "summary": "The AI company behind the Claude chatbot will offer its shares at between $70 and $78, which is lower than what was expected.",
-    "link": "https://www.bbc.co.uk/news/articles/crpdgd723x2zo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 10 Nov 2026 17:56:12 GMT",
-    "collected_at": "2026-11-11T00:56:07.166408+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/ck1wvwwl3x0go?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Nvidia hires major US law firm to investigate alleged Chinese spy affair",
-    "summary": "The appointment was made after it emerged Jensen Huang had an affair with a woman believed to be a spy for China.",
-    "link": "https://www.bbc.co.uk/news/articles/ck1wvwwl3x0go?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 10 Nov 2026 22:52:15 GMT",
-    "collected_at": "2026-11-11T00:56:07.166404+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cx5ynyg6j375o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Stickers and building sets help drive toy sales ahead of Christmas rush",
-    "summary": "A bumper year so far for toy sales comes as debate intensifies over screen time and tech connectivity.",
-    "link": "https://www.bbc.co.uk/news/articles/cx5ynyg6j375o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 11 Nov 2026 00:16:44 GMT",
-    "collected_at": "2026-11-11T00:56:07.166399+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c3702jjkez4ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Poundland hopeful for last-minute rescue deal to stave off collapse",
-    "summary": "The BBC understands the discount chain, which has been edging towards administration, will be given more time to find a buyer.",
-    "link": "https://www.bbc.co.uk/news/articles/c3702jjkez4ko?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 11 Nov 2026 00:02:07 GMT",
-    "collected_at": "2026-11-11T00:56:07.166382+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/11/09/nx-s1-6032701/economist-discusses-taxing-the-ultra-wealthy-and-their-impact-on-the-economy",
-    "source": "NPR Economy",
-    "title": "Economist discusses taxing the ultra wealthy and their impact on the economy",
-    "summary": "NPR's Steve Inskeep speaks with economist and wealth tax expert Gabriel Zucman about millionaire and billionaire taxes and their impact on the economy.",
-    "link": "https://www.npr.org/2026/11/09/nx-s1-6032701/economist-discusses-taxing-the-ultra-wealthy-and-their-impact-on-the-economy",
-    "published": "Mon, 09 Nov 2026 04:43:14 -0500",
-    "collected_at": "2026-11-10T03:01:17.227608+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/ckgel338xql3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "What we know so far about Jensen Huang's affair with suspected Chinese spy",
-    "summary": "The billionaire tech executive finds himself mired in a personal and national security scandal.",
-    "link": "https://www.bbc.co.uk/news/articles/ckgel338xql3o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 09 Nov 2026 23:51:22 GMT",
-    "collected_at": "2026-11-10T03:01:16.999401+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cry838v4qzvyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Qantas to outsource 850 local jobs with most roles moving to India",
-    "summary": "The Australian airline said the move was aimed at modernising its IT systems and noted the impact of AI.",
-    "link": "https://www.bbc.co.uk/news/articles/cry838v4qzvyo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 10 Nov 2026 01:55:22 GMT",
-    "collected_at": "2026-11-10T03:01:16.999395+00:00"
   }
 ]
