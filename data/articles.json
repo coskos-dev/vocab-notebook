@@ -1,5 +1,14 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Boxing Day sales footfall down 11% year on year",
+    "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+    "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 26 Dec 2026 18:08:04 GMT",
+    "collected_at": "2026-12-27T00:11:51.559718+00:00"
+  },
+  {
     "id": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
     "source": "NPR Economy",
     "title": "How AI companies can avoid paying their fair share",
@@ -2689,14 +2698,5 @@
     "link": "https://www.npr.org/2026/11/10/nx-s1-6034518/inflation-consumer-prices-economy-gas-prices",
     "published": "Tue, 10 Nov 2026 09:35:50 -0500",
     "collected_at": "2026-11-11T00:56:07.315107+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqp8g8p53x6ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Kim Kardashian's Skims offers refunds for $148 advent calendar after backlash",
-    "summary": "The contents of the calendar, including hair clips and keychains, have been widely criticised on social media.",
-    "link": "https://www.bbc.co.uk/news/articles/cqp8g8p53x6ko?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 10 Nov 2026 17:04:55 GMT",
-    "collected_at": "2026-11-11T00:56:07.166420+00:00"
   }
 ]
