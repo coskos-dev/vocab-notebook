@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
+    "source": "NPR Economy",
+    "title": "A look at the U.S. economy in 2026",
+    "summary": "2026 was a year of low unemployment and high inflation. How did the U.S. economy stack up?",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
+    "published": "Mon, 28 Dec 2026 04:49:46 -0500",
+    "collected_at": "2026-12-29T03:17:45.399844+00:00"
+  },
+  {
+    "id": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
+    "source": "NPR Economy",
+    "title": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
+    "summary": "NPR's A Martinez speaks with David Wessel of the Brookings Institution about his predictions for the health of the economy in 2027.",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
+    "published": "Mon, 28 Dec 2026 04:50:07 -0500",
+    "collected_at": "2026-12-29T03:17:45.399831+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 28 Dec 2026 03:37:58 GMT",
+    "collected_at": "2026-12-29T03:17:45.273583+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+    "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 28 Dec 2026 09:25:52 GMT",
+    "collected_at": "2026-12-29T03:17:45.273560+00:00"
+  },
+  {
     "id": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
     "source": "NPR Economy",
     "title": "The price of oil and gas saw wild fluctuations in 2026",
@@ -2662,41 +2698,5 @@
     "link": "https://www.bbc.co.uk/news/articles/cm62y0wrnz9zo?at_medium=RSS&at_campaign=rss",
     "published": "Fri, 13 Nov 2026 00:13:35 GMT",
     "collected_at": "2026-11-13T01:33:21.176324+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c5gm3g9ldz8xo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Microsoft struggling to restore service as global outage affects Outlook and Teams",
-    "summary": "Services including Teams, Outlook and Microsoft's AI software Copilot have been affected by \"connectivity problems\".",
-    "link": "https://www.bbc.co.uk/news/articles/c5gm3g9ldz8xo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 12 Nov 2026 20:25:29 GMT",
-    "collected_at": "2026-11-13T01:33:21.176320+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking giant into turmoil",
-    "summary": "US lawmakers now want to question him over whether one of his alleged relationships was with a Chinese spy.",
-    "link": "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 12 Nov 2026 23:34:05 GMT",
-    "collected_at": "2026-11-13T01:33:21.176300+00:00"
-  },
-  {
-    "id": "https://www.npr.org/2026/11/11/nx-s1-6037588/gasoline-price-below-4-dollars-gallon",
-    "source": "NPR Economy",
-    "title": "Why is gasoline suddenly under $4 a gallon?",
-    "summary": "The average price of a gallon of gasoline dipped below $4 this week for the first time in months. Does that mean more relief is coming for drivers?",
-    "link": "https://www.npr.org/2026/11/11/nx-s1-6037588/gasoline-price-below-4-dollars-gallon",
-    "published": "Wed, 11 Nov 2026 14:59:14 -0500",
-    "collected_at": "2026-11-12T02:01:57.886781+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cm89ze7qepvyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "From Paris to DC - why offices are being turned into apartments",
-    "summary": "Office buildings with low occupancy rates are being transformed into flats.",
-    "link": "https://www.bbc.co.uk/news/articles/cm89ze7qepvyo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 12 Nov 2026 00:05:40 GMT",
-    "collected_at": "2026-11-12T02:01:57.670959+00:00"
   }
 ]
