@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 30 Dec 2026 01:21:01 GMT",
+    "collected_at": "2026-12-30T01:43:15.365220+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Discount retailer Poundstretcher on brink of administration",
+    "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 29 Dec 2026 16:18:28 GMT",
+    "collected_at": "2026-12-30T01:43:15.365201+00:00"
+  },
+  {
     "id": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
     "source": "NPR Economy",
     "title": "A look at the U.S. economy in 2026",
@@ -2680,23 +2698,5 @@
     "link": "https://www.bbc.co.uk/news/articles/cj62p32k90wyo?at_medium=RSS&at_campaign=rss",
     "published": "Thu, 12 Nov 2026 13:27:09 GMT",
     "collected_at": "2026-11-13T01:33:21.176331+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqgm37dv20e8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Who is Nvidia's interim CEO Colette Kress - and who could take over permanently?",
-    "summary": "Chief financial officer Colette Kress in in charge of Nvidia for now, but several others are in the frame as potential successors.",
-    "link": "https://www.bbc.co.uk/news/articles/cqgm37dv20e8o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 12 Nov 2026 15:10:32 GMT",
-    "collected_at": "2026-11-13T01:33:21.176327+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cm62y0wrnz9zo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "The rise of 'housefishing' - when does using AI go from enhancing to misleading?",
-    "summary": "Experts warn that using AI to enhance property images can go too far and mislead prospective buyers.",
-    "link": "https://www.bbc.co.uk/news/articles/cm62y0wrnz9zo?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 13 Nov 2026 00:13:35 GMT",
-    "collected_at": "2026-11-13T01:33:21.176324+00:00"
   }
 ]
