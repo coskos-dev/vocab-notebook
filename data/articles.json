@@ -1,5 +1,32 @@
 [
   {
+    "id": "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low",
+    "source": "NPR Economy",
+    "title": "Homebuilder sentiment about the housing market has reached a 15-year low",
+    "summary": "Homebuilders are feeling the most pessimistic about the housing market since the Great Recession. That includes those building custom luxury houses as well as the ones making smaller homes for rent.",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low",
+    "published": "Fri, 01 Jan 2027 16:52:35 -0500",
+    "collected_at": "2027-01-02T01:44:37.764350+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 01 Jan 2027 04:10:27 GMT",
+    "collected_at": "2027-01-02T01:44:37.657199+00:00"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "title": "Energy bills rise for millions as price cap jumps by 26%",
+    "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 01 Jan 2027 10:43:50 GMT",
+    "collected_at": "2027-01-02T01:44:37.657178+00:00"
+  },
+  {
     "id": "https://www.npr.org/2026/12/31/nx-s1-6095477/stocks-had-a-volatile-ride-in-2026-will-things-change-in-the-new-year",
     "source": "NPR Economy",
     "title": "Stocks had a volatile ride in 2026. Will things change in the new year?",
@@ -2671,32 +2698,5 @@
     "link": "https://www.bbc.co.uk/news/articles/c38xzy980924o?at_medium=RSS&at_campaign=rss",
     "published": "Mon, 16 Nov 2026 22:32:47 GMT",
     "collected_at": "2026-11-17T03:15:25.670479+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqr7gn1zmlj1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Minister backs legal right to job support for young people",
-    "summary": "The work and pensions secretary said the level of support currently on offer was too vague.",
-    "link": "https://www.bbc.co.uk/news/articles/cqr7gn1zmlj1o?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 15 Nov 2026 13:06:15 GMT",
-    "collected_at": "2026-11-16T00:29:31.169387+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Suspected China spy linked to Nvidia's ex-boss left in 2025, Megaspeed says",
-    "summary": "The Nvidia scandal has raised questions over whether advanced AI chips ended up in China, despite US restrictions.",
-    "link": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 15 Nov 2026 22:24:20 GMT",
-    "collected_at": "2026-11-16T00:29:31.169381+00:00"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c6p9dzmj514ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "title": "Cut national insurance for under-25s to create jobs, Milburn report to say",
-    "summary": "The report being launched this week will suggest gradually reducing employment costs over five years.",
-    "link": "https://www.bbc.co.uk/news/articles/c6p9dzmj514ko?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 15 Nov 2026 22:30:03 GMT",
-    "collected_at": "2026-11-16T00:29:31.169375+00:00"
   }
 ]
